@@ -1,0 +1,235 @@
+@font-face{
+    font-family: "Minhafonte";
+    src:url("./assets/fonts/DMSans-VariableFont_opsz\,wght.ttf") format("truetype");
+    font-weight: nomal;
+    font-style: normal; 
+}
+
+/* Criando uma variaveis de cores */
+
+:root{
+    --azul_escuro:#16344d;
+    --cinza_claro: #dfdfdf;
+    --azul_quase_preto:#121b2d;
+    --azul_muito_preto:#121a2c;
+    --azul_intermediario:#192d3f;
+    --variacao_do_azul_escuro:#121a2b;
+    --azul_quase_preto_profundo:#121825;
+    --azul_escuro_medio:#182d3f;
+    --azul_grafite:#131d33;
+    --azul_marinho_frofunco:#0e1423;
+    --quase_presto_azulado:#121824;
+    --azul_claro:#50D8D7;
+}
+
+*{
+    font-family: "Minhafonte","sans-serif";
+    padding: 0;
+    margin: 0;
+    color: var(--cinza_claro);
+}
+
+.top_conteudo{
+    /* height:5vh; */
+    background-color: var(--azul_intermediario);
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 5px;
+}
+
+.top_menu{
+    background-color: var(--azul_grafite);
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+
+.top_menu .menu{
+    width: 30%;
+    height: 5vh;
+    /* background: #0e1423; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.menu a{
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.5s;
+}
+a:hover{
+    color: rgb(93, 93, 253);
+}
+.serch{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    /* justify-content: space-around; */
+    align-items: center;
+}
+.serch .pesquisa{
+    width: 70%;
+    height: 5vh;
+    background-color: #dfdfdf;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.serch .icones{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilizando a sec;\ao main */
+
+.body_main{
+    background-image: url(./assets/img/background/background1.jpeg);
+    height: 80vh;
+}
+.text_mensagem{
+    background: rgba(41, 41, 116, 0.5) ;
+    height:80vh ;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; 
+}
+
+.text h1, .text p{
+    width: 50%;
+    font-size: 60px;
+    text-align: center;
+    line-height: 1.2;
+}
+.text p{
+    padding-top: 10px;
+    font-size: 15px;
+}
+.text .btn_01{
+    height: 5vh;
+    width: 15%;
+    background-color: var(--azul_claro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.btn_01 a{
+    text-decoration: none;
+    color: var(--azul_marinho_frofunco);
+    display: flex;
+    justify-content: center;
+}
+
+.div_services{
+    height: 20vh;
+    background-color: var(--azul_intermediario);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.div_services .div_entregas,.div_services .div_atendimentos,
+.div_services .div_pagamentos, .div_services .div_encomendas{
+    height: 15vh;
+    /* background-color: #50D8D7; */
+    width: 18%;
+    margin: 10px;
+    border-right: 1px solid #50D8D7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.div_services .div_encomendas{
+     border-right: none;
+}
+
+.entrega_conteudo h4,.atendimento_conteudo h4,
+.pagamento_conteudo h4 , .encomenda_conteudo h4{
+    color: var(--azul_claro);
+    font-size: 18px;
+}
+.entrega_conteudo p, .atendimento_conteudo p
+.pagamento_conteudo p, .encomenda_conteudo p{
+    font-size: 15px;
+}
+
+/* Estilizando o footer */
+
+
+.div_footer{
+    background-image: url(./assets/img/background/background2.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+}
+.cortina{
+    background-color: rgba(2, 2, 19, 0.9);
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.note_footer{
+    height: 40vh;
+    width: 35%;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.note_footer p{
+    font-family: 15px;
+    line-height: 25px;
+    word-spacing: 1px;
+    text-align: justify;
+}
+
+.categoria, .ajuda, .empresa{
+    height: 40vh;
+    width: 15%;
+    /* background-color: red; */
+}
+
+.categoria h3, .ajuda h3, .empresa h3{
+padding-bottom:20px ;
+font-size: 25px;
+}
+hr{
+    height: 1px;
+    background-color: var(--azul_claro);
+    width: 30%;
+}
+.categoria ul, .ajuda ul, .empresa ul {
+    padding-top: 20px;
+    list-style-type: none;
+}
+.categoria ul li, .ajuda ul li, .empresa ul li{
+    font-size: 15px;
+    line-height: 30px;
+}
+
+.copyright{
+    display: flex;
+    height: 10vh;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
